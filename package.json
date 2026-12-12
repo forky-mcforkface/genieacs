@@ -40,7 +40,7 @@
     "koa-compress": "^5.2.0",
     "koa-jwt": "^4.0.3",
     "koa-send": "^5.0.1",
-    "mongodb": "^4.16.0",
+    "mongodb": "^7.9.0",
     "seedrandom": "^3.0.5"
   },
   "devDependencies": {
